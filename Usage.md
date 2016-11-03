@@ -1,19 +1,19 @@
-Init scrollLock (will automatically lock element) document
+Init scrollLock (will automatically lock element) on document element
 
 `$(document).scrollLocker();`
 
-Unlock document
+Unlock document element
 
 `$(document).scrollLocker('unlock');`
 
-Init iframe (without automatically locking element)
+Init scrollLock on all iframe (without automatically locking element) elements
 
 `$('iframe').scrollLocker({autoLock:false});`
 
-Lock iframe
+Lock all iframe elements
 
 `$('iframe').scrollLocker('lock');`
 
-Unlock iframe
+Unlock all iframe elements
 
 `$('iframe').scrollLocker('unlock');`
